@@ -27,3 +27,9 @@ I`m not sure that i agree
 That is a good point  
 How about if we call it  
 The way I see things  
+
+
+## Reformulating
+Do you mean to ...  
+So you are saing that ...  
+What you mean is ...  
