@@ -27,7 +27,7 @@ I`m not sure that i agree
 That is a good point  
 How about if we call it  
 The way I see things  
-Please consider there changes  
+Please consider these changes  
 
 
 ## Reformulating
