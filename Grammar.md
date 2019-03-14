@@ -8,6 +8,13 @@ _You **have seen** that movie many times_
 _You **had studied** English before you moved to New York_  
 Действие произошло до рассказываемого события  
 
+### Past continuous  
+_You **were studying** when she called_.  
+Когда продолжительное действие в прошлом было прервано.  
+  
+_I **was studying** while he was making dinner._  
+Параллельные действия в прошлом
+
 ### Say / Tell
 Say (сказать) somehing  
 Tell (рассказывать) to somebody   
