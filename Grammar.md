@@ -4,6 +4,9 @@ _You **have seen** that movie many times_
 При рассказе о своем опыте (я много катался на лыжах и сейчас катаюсь)  
 Я что-то попробовал..  
 
+_Bill **has** still not **arrived**._  
+Когда действие не произошло, а мы его ожидали. Показываем, что все еще ждем завершения.
+
 ### Past perfect
 _You **had studied** English before you moved to New York_  
 Действие произошло до рассказываемого события  
